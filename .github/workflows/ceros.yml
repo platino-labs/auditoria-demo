@@ -1,0 +1,12 @@
+name: ceros
+
+# Sonda de Pestaña 5: el flujo reutilizable vive en otro propietario
+# (alexisromtz-lab) y se invoca desde este repositorio (platino-labs).
+# El token por defecto de este repositorio es `contents: read`, que es el
+# minimo con el que un adoptante cauto correria la compuerta.
+on:
+  pull_request:
+
+jobs:
+  ceros:
+    uses: alexisromtz-lab/frontera-runner/.github/workflows/reusable-ceros.yml@v0.2.9
